@@ -359,7 +359,7 @@ steps:
         selected_category_ids: $.message.catalog.providers[0].items[0].category_ids
         selected_provider: $.message.catalog.providers[0]
         form_id: $.message.catalog.providers[0].items[0].xinput.form.id
-        individual_information_form: $..form.url
+        individual_information_form: EVAL#ZnVuY3Rpb24gZ2V0U2F2ZShwYXlsb2FkKSB7CiAgY29uc3QgQ0FURUdPUllfQ09ERSA9ICJJTkRJVklEVUFMX0lOU1VSQU5DRSI7CgogIGNvbnN0IHByb3ZpZGVycyA9IHBheWxvYWQubWVzc2FnZT8uY2F0YWxvZz8ucHJvdmlkZXJzID8/IFtdOwoKICBmb3IgKGNvbnN0IHByb3ZpZGVyIG9mIHByb3ZpZGVycykgewogICAgY29uc3QgbWF0Y2hlZENhdGVnb3J5ID0gKHByb3ZpZGVyLmNhdGVnb3JpZXMgPz8gW10pLmZpbmQoCiAgICAgIChjYXRlZ29yeSkgPT4gY2F0ZWdvcnkuZGVzY3JpcHRvcj8uY29kZSA9PT0gQ0FURUdPUllfQ09ERSwKICAgICk7CgogICAgaWYgKCFtYXRjaGVkQ2F0ZWdvcnkpIGNvbnRpbnVlOwoKICAgIGNvbnN0IGNhdGVnb3J5SWQgPSBtYXRjaGVkQ2F0ZWdvcnkuaWQ7CgogICAgY29uc3QgbWF0Y2hlZEl0ZW0gPSAocHJvdmlkZXIuaXRlbXMgPz8gW10pLmZpbmQoCiAgICAgIChpdGVtKSA9PgogICAgICAgIGl0ZW0uY2F0ZWdvcnlfaWRzPy5pbmNsdWRlcyhjYXRlZ29yeUlkKSAmJiBpdGVtLnhpbnB1dD8uZm9ybT8udXJsLAogICAgKTsKCiAgICBpZiAobWF0Y2hlZEl0ZW0pIHsKICAgICAgcmV0dXJuIG1hdGNoZWRJdGVtLnhpbnB1dC5mb3JtLnVybDsKICAgIH0KICB9CgogIHJldHVybiBudWxsOwp9Cg==
         on_search_tags: $.message.catalog.tags[*]
         on_search_fulfillments: $.message.catalog.providers[0].fulfillments
       inputs: {}
