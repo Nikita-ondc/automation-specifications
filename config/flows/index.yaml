@@ -509,6 +509,10 @@ flows:
     meta:
       order: 4
       type: PRIMARY
+      secondary_flows:
+        - Claim_Health_Insurance(PRE-ORDER-Family)
+        - Renew_Health_Insurance(PRE-ORDER-Family)
+        - Cancel_Health_Insurance(PRE-ORDER-Family)
     usecase: Health Insurance
     tags:
       - WORKBENCH
@@ -517,6 +521,153 @@ flows:
     description: A family initiates a health insurance application by searching available plans, completing information forms for each family member, undergoing health assessment through dynamic questionnaires, and confirming their selected coverage.
     config:
       $ref: ./HEALTH INSURANCE/Health_Insurance_Application_PRE-ORDER-Family_.yaml
+
+  - type: playground
+    id: Cancel_Health_Insurance(PRE-ORDER-Family)
+    meta:
+      order: 29
+      type: SECONDARY
+      hide_actions:
+        - search2
+        - on_search2
+        - family_information_form
+        - search4
+        - on_search4
+        - select
+        - on_select
+        - ped_details_form
+        - select2
+        - on_select2
+        - Ekyc_details_form
+        - on_status_unsolicited4
+        - init
+        - on_init
+        - Proposer_Details_form
+        - init2
+        - on_init2
+        - nominee_details_form
+        - payment_form
+        - on_status_unsolicited_payment
+        - confirm2
+        - on_confirm2
+      visible_actions:
+        - cancel
+        - on_cancel
+        - on_update_unsolicited7
+      display:
+        actions:
+          cancel: Request policy cancellation
+          on_cancel: Receive the cancellation confirmation
+          on_update_unsolicited7: Receive a cancellation status update
+    usecase: Health Insurance
+    tags:
+      - WORKBENCH
+      - MANDATORY
+      - REPORTABLE
+    description: A family completes the pre-order health insurance application through to confirmation, then searches for their policy and initiates a cancellation request, proceeding through confirmation and verification steps to process the policy termination.
+    config:
+      $ref: ./HEALTH INSURANCE/Cancel_Health_Insurance_PRE-ORDER-Family_.yaml
+
+  - type: playground
+    id: Claim_Health_Insurance(PRE-ORDER-Family)
+    meta:
+      order: 30
+      type: SECONDARY
+      hide_actions:
+        - search2
+        - on_search2
+        - family_information_form
+        - search4
+        - on_search4
+        - select
+        - on_select
+        - ped_details_form
+        - select2
+        - on_select2
+        - Ekyc_details_form
+        - on_status_unsolicited4
+        - init
+        - on_init
+        - Proposer_Details_form
+        - init2
+        - on_init2
+        - nominee_details_form
+        - payment_form
+        - on_status_unsolicited_payment
+        - confirm2
+        - on_confirm2
+      visible_actions:
+        - claim_form
+        - on_update_unsolicited2
+        - on_update_unsolicited3
+        - on_status_unsolicited
+        - on_update_unsolicited4
+      display:
+        actions:
+          claim_form: Submit identity and personal details for claim verification
+          on_update_unsolicited2: Receive the processed claim order with claim form documents
+          on_update_unsolicited3: Receive a claim order update with documentation
+          on_status_unsolicited: Receive a claim status update with document references
+          on_update_unsolicited4: Receive the claim processing status update
+    usecase: Health Insurance
+    tags:
+      - WORKBENCH
+      - MANDATORY
+      - REPORTABLE
+    description: A family completes the pre-order health insurance application through to confirmation, then submits a claim covering policy and member discovery, claim detail selection through multiple forms, and real-time status tracking.
+    config:
+      $ref: ./HEALTH INSURANCE/Claim_Health_Insurance_PRE-ORDER-Family_.yaml
+
+  - type: playground
+    id: Renew_Health_Insurance(PRE-ORDER-Family)
+    meta:
+      order: 31
+      type: SECONDARY
+      hide_actions:
+        - search2
+        - on_search2
+        - family_information_form
+        - search4
+        - on_search4
+        - select
+        - on_select
+        - ped_details_form
+        - select2
+        - on_select2
+        - Ekyc_details_form
+        - on_status_unsolicited4
+        - init
+        - on_init
+        - Proposer_Details_form
+        - init2
+        - on_init2
+        - nominee_details_form
+        - payment_form
+        - on_status_unsolicited_payment
+        - confirm2
+        - on_confirm2
+      visible_actions:
+        - on_update_unsolicited
+        - renew_form
+        - on_update_unsolicited5
+        - on_status_unsolicited2
+        - on_update_unsolicited6
+      display:
+        actions:
+          on_update_unsolicited: Receive the renewal order confirmation with form documents
+          renew_form: Submit identity details for renewal authorization
+          on_update_unsolicited5: Receive the completed renewal policy details
+          on_status_unsolicited2: Receive a renewal order status update
+          on_update_unsolicited6: Receive a renewal progress update
+    usecase: Health Insurance
+    tags:
+      - WORKBENCH
+      - MANDATORY
+      - REPORTABLE
+    description: A family completes the pre-order health insurance application through to confirmation, then searches for their policy, selects appropriate coverage, submits updated health and personal information, and activates the renewed policy.
+    config:
+      $ref: ./HEALTH INSURANCE/Renew_Health_Insurance_PRE-ORDER-Family_.yaml
+
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Family-With-ManualReview)
     meta:
@@ -535,6 +686,10 @@ flows:
     meta:
       order: 2
       type: PRIMARY
+      secondary_flows:
+        - Claim_Health_Insurance(PRE-ORDER-Individual)
+        - Renew_Health_Insurance(PRE-ORDER-Individual)
+        - Cancel_Health_Insurance(PRE-ORDER-Individual)
     usecase: Health Insurance
     tags:
       - WORKBENCH
@@ -543,6 +698,152 @@ flows:
     description: An individual health insurance applicant searches for available plans, selects a suitable offering, and completes the multi-step application process by providing personal and underwriting information before confirming their enrollment request.
     config:
       $ref: ./HEALTH INSURANCE/Health_Insurance_Application_PRE-ORDER-Individual_.yaml
+
+  - type: playground
+    id: Cancel_Health_Insurance(PRE-ORDER-Individual)
+    meta:
+      order: 28
+      type: SECONDARY
+      hide_actions:
+        - search
+        - on_search
+        - individual_information_form
+        - search3
+        - on_search3
+        - select
+        - on_select
+        - ped_details_form
+        - select2
+        - on_select2
+        - Ekyc_details_form
+        - on_status_unsolicited4
+        - init
+        - on_init
+        - Proposer_Details_form
+        - init2
+        - on_init2
+        - nominee_details_form
+        - payment_form
+        - on_status_unsolicited_payment
+        - confirm2
+        - on_confirm2
+      visible_actions:
+        - cancel
+        - on_cancel
+        - on_update_unsolicited7
+      display:
+        actions:
+          cancel: Request policy cancellation
+          on_cancel: Receive the cancellation confirmation
+          on_update_unsolicited7: Receive a cancellation status update
+    usecase: Health Insurance
+    tags:
+      - WORKBENCH
+      - MANDATORY
+      - REPORTABLE
+    description: An individual customer completes the pre-order health insurance application through to confirmation, then searches for their policy and initiates a cancellation request, proceeding through confirmation and verification steps to process the policy termination.
+    config:
+      $ref: ./HEALTH INSURANCE/Cancel_Health_Insurance_PRE-ORDER-Individual_.yaml
+
+  - type: playground
+    id: Claim_Health_Insurance(PRE-ORDER-Individual)
+    meta:
+      order: 32
+      type: SECONDARY
+      hide_actions:
+        - search
+        - on_search
+        - individual_information_form
+        - search3
+        - on_search3
+        - select
+        - on_select
+        - ped_details_form
+        - select2
+        - on_select2
+        - Ekyc_details_form
+        - on_status_unsolicited4
+        - init
+        - on_init
+        - Proposer_Details_form
+        - init2
+        - on_init2
+        - nominee_details_form
+        - payment_form
+        - on_status_unsolicited_payment
+        - confirm2
+        - on_confirm2
+      visible_actions:
+        - claim_form
+        - on_update_unsolicited2
+        - on_update_unsolicited3
+        - on_status_unsolicited
+        - on_update_unsolicited4
+      display:
+        actions:
+          claim_form: Submit identity and personal details for claim verification
+          on_update_unsolicited2: Receive the processed claim order with claim form documents
+          on_update_unsolicited3: Receive a claim order update with documentation
+          on_status_unsolicited: Receive a claim status update with document references
+          on_update_unsolicited4: Receive the claim processing status update
+    usecase: Health Insurance
+    tags:
+      - WORKBENCH
+      - MANDATORY
+      - REPORTABLE
+    description: An individual completes the pre-order health insurance application through to confirmation, then submits a comprehensive claim through multi-step documentation forms, and tracks claim status throughout processing and approval.
+    config:
+      $ref: ./HEALTH INSURANCE/Claim_Health_Insurance_PRE-ORDER-Individual_.yaml
+
+  - type: playground
+    id: Renew_Health_Insurance(PRE-ORDER-Individual)
+    meta:
+      order: 33
+      type: SECONDARY
+      hide_actions:
+        - search
+        - on_search
+        - individual_information_form
+        - search3
+        - on_search3
+        - select
+        - on_select
+        - ped_details_form
+        - select2
+        - on_select2
+        - Ekyc_details_form
+        - on_status_unsolicited4
+        - init
+        - on_init
+        - Proposer_Details_form
+        - init2
+        - on_init2
+        - nominee_details_form
+        - payment_form
+        - on_status_unsolicited_payment
+        - confirm2
+        - on_confirm2
+      visible_actions:
+        - on_update_unsolicited
+        - renew_form
+        - on_update_unsolicited5
+        - on_status_unsolicited2
+        - on_update_unsolicited6
+      display:
+        actions:
+          on_update_unsolicited: Receive the renewal order confirmation with form documents
+          renew_form: Submit identity details for renewal authorization
+          on_update_unsolicited5: Receive the completed renewal policy details
+          on_status_unsolicited2: Receive a renewal order status update
+          on_update_unsolicited6: Receive a renewal progress update
+    usecase: Health Insurance
+    tags:
+      - WORKBENCH
+      - MANDATORY
+      - REPORTABLE
+    description: An individual completes the pre-order health insurance application through to confirmation, then searches for their policy, completes required information forms, and confirms the renewal of their coverage.
+    config:
+      $ref: ./HEALTH INSURANCE/Renew_Health_Insurance_PRE-ORDER-Individual_.yaml
 
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Individual-With-ManualReview)
