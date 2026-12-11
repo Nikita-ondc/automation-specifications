@@ -80,6 +80,7 @@ supportedActions:
     - on_cancel
     - status
     - on_update
+    - on_confirm
   on_cancel:
     - cancel
     - status
