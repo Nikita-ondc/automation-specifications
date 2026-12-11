@@ -214,7 +214,6 @@ flows:
         - Cancel_Health_Insurance(Family)
         - Health_Insurance_Application(Family)_With_IGM(v-1.0.0)
       display:
-        preferred: true
         sections:
           - name: Product Discovery
             actions:
@@ -352,7 +351,6 @@ flows:
         - Cancel_Health_Insurance(Individual)
         - Health_Insurance_Application(Individual)_With_IGM(v-1.0.0)
       display:
-        preferred: true
         sections:
           - name: Product Discovery
             actions:
@@ -513,6 +511,51 @@ flows:
         - Claim_Health_Insurance(PRE-ORDER-Family)
         - Renew_Health_Insurance(PRE-ORDER-Family)
         - Cancel_Health_Insurance(PRE-ORDER-Family)
+      display:
+        preferred: true
+        sections:
+          - name: Product Discovery
+            actions:
+              search2: Search for Health Insurance products
+              on_search2: Receive Health Insurance product catalogue
+          - name: Personal Details Form
+            actions:
+              family_information_form: Submit family personal details
+          - name: Personalized Offer Generation
+            actions:
+              search4: Request personalized Health Insurance offers
+              on_search4: Receive personalized Health Insurance offers
+          - name: Offer Selection
+            actions:
+              select: Select a Health Insurance offer
+              on_select: Receive the selected Health Insurance offer quote
+          - name: Pre-Existing Disease Form
+            actions:
+              ped_details_form: Submit pre-existing disease details
+          - name: Offer Finalization
+            actions:
+              select2: Finalize the selected Health Insurance offer
+              on_select2: Receive the finalized Health Insurance offer quote
+          - name: EKYC Step
+            actions:
+              Ekyc_details_form: Submit EKYC details
+              on_status_unsolicited4: Receive EKYC verification status update
+              init: Initialize the Health Insurance order
+              on_init: Receive the initialized Health Insurance order
+          - name: Proposer Details Form
+            actions:
+              Proposer_Details_form: Submit proposer details
+              init2: Initialize the order with proposer details
+              on_init2: Receive the order updated with proposer details
+          - name: Nominee Details Form
+            actions:
+              nominee_details_form: Submit nominee details
+          - name: Payment And Confirmation
+            actions:
+              payment_form: Submit payment for the Health Insurance policy
+              on_status_unsolicited_payment: Receive the payment status update
+              confirm2: Confirm the Health Insurance policy purchase
+              on_confirm2: Receive the confirmed Health Insurance policy order
     usecase: Health Insurance
     tags:
       - WORKBENCH
@@ -690,6 +733,51 @@ flows:
         - Claim_Health_Insurance(PRE-ORDER-Individual)
         - Renew_Health_Insurance(PRE-ORDER-Individual)
         - Cancel_Health_Insurance(PRE-ORDER-Individual)
+      display:
+        preferred: true
+        sections:
+          - name: Product Discovery
+            actions:
+              search: Search for Health Insurance products
+              on_search: Receive Health Insurance product catalogue
+          - name: Personal Details Form
+            actions:
+              individual_information_form: Submit individual personal details
+          - name: Personalized Offer Generation
+            actions:
+              search3: Request personalized Health Insurance offers
+              on_search3: Receive personalized Health Insurance offers
+          - name: Offer Selection
+            actions:
+              select: Select a Health Insurance offer
+              on_select: Receive the selected Health Insurance offer quote
+          - name: Pre-Existing Disease Form
+            actions:
+              ped_details_form: Submit pre-existing disease details
+          - name: Offer Finalization
+            actions:
+              select2: Finalize the selected Health Insurance offer
+              on_select2: Receive the finalized Health Insurance offer quote
+          - name: EKYC Step
+            actions:
+              Ekyc_details_form: Submit EKYC details
+              on_status_unsolicited4: Receive EKYC verification status update
+              init: Initialize the Health Insurance order
+              on_init: Receive the initialized Health Insurance order
+          - name: Proposer Details Form
+            actions:
+              Proposer_Details_form: Submit proposer details
+              init2: Initialize the order with proposer details
+              on_init2: Receive the order updated with proposer details
+          - name: Nominee Details Form
+            actions:
+              nominee_details_form: Submit nominee details
+          - name: Payment And Confirmation
+            actions:
+              payment_form: Submit payment for the Health Insurance policy
+              on_status_unsolicited_payment: Receive the payment status update
+              confirm2: Confirm the Health Insurance policy purchase
+              on_confirm2: Receive the confirmed Health Insurance policy order
     usecase: Health Insurance
     tags:
       - WORKBENCH

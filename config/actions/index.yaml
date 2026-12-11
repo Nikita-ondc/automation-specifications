@@ -190,7 +190,6 @@ apiProperties:
     transaction_partner:
       - confirm
       - on_confirm
-      - on_update
   on_cancel:
     async_predecessor: null
     transaction_partner:
