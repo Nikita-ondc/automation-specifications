@@ -3378,7 +3378,6 @@ _TESTS_:
     - _NAME_: TRANSACTION_ID_MANDATORY
       attr: $.context.transaction_id
       _RETURN_: attr are present
-  - *id004
   - _NAME_: UPDATE_DOMAIN
     _RETURN_:
     - _NAME_: DOMAIN_MANDATORY
