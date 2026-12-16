@@ -51,7 +51,7 @@ flows:
   - type: playground
     id: Cancel_Health_Insurance(Individual)
     meta:
-      order: 10
+      order: 3
       type: SECONDARY
       hide_actions:
         - search
@@ -100,7 +100,7 @@ flows:
   - type: playground
     id: Claim_Health_Insurance(Family)
     meta:
-      order: 7
+      order: 9
       type: SECONDARY
       hide_actions:
         - search2
@@ -153,7 +153,7 @@ flows:
   - type: playground
     id: Claim_Health_Insurance(Individual)
     meta:
-      order: 6
+      order: 1
       type: SECONDARY
       hide_actions:
         - search
@@ -206,7 +206,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(Family)
     meta:
-      order: 1
+      order: 8
       type: PRIMARY
       secondary_flows:
         - Claim_Health_Insurance(Family)
@@ -277,7 +277,7 @@ flows:
   - type: playground
     id: Payment_Failure_Health_Insurance(Family)
     meta:
-      order: 14
+      order: 13
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -289,7 +289,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(Family)_With_IGM(v-1.0.0)
     meta:
-      order: 13
+      order: 12
       type: SECONDARY
       hide_actions:
         - search2
@@ -414,7 +414,7 @@ flows:
   - type: playground
     id: Payment_Failure_Health_Insurance(Individual)
     meta:
-      order: 15
+      order: 5
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -427,7 +427,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(Individual)_Offer_Update
     meta:
-      order: 22
+      order: 6
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -439,7 +439,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(Individual)_Offer_Update_Rejected
     meta:
-      order: 23
+      order: 7
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -451,7 +451,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(Individual)_With_IGM(v-1.0.0)
     meta:
-      order: 12
+      order: 4
       type: SECONDARY
       hide_actions:
         - search
@@ -505,7 +505,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Family)
     meta:
-      order: 4
+      order: 24
       type: PRIMARY
       secondary_flows:
         - Claim_Health_Insurance(PRE-ORDER-Family)
@@ -568,7 +568,7 @@ flows:
   - type: playground
     id: Cancel_Health_Insurance(PRE-ORDER-Family)
     meta:
-      order: 29
+      order: 27
       type: SECONDARY
       hide_actions:
         - search2
@@ -614,7 +614,7 @@ flows:
   - type: playground
     id: Claim_Health_Insurance(PRE-ORDER-Family)
     meta:
-      order: 30
+      order: 25
       type: SECONDARY
       hide_actions:
         - search2
@@ -664,7 +664,7 @@ flows:
   - type: playground
     id: Renew_Health_Insurance(PRE-ORDER-Family)
     meta:
-      order: 31
+      order: 26
       type: SECONDARY
       hide_actions:
         - search2
@@ -714,7 +714,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Family-With-ManualReview)
     meta:
-      order: 5
+      order: 28
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -727,7 +727,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Individual)
     meta:
-      order: 2
+      order: 14
       type: PRIMARY
       secondary_flows:
         - Claim_Health_Insurance(PRE-ORDER-Individual)
@@ -790,7 +790,7 @@ flows:
   - type: playground
     id: Cancel_Health_Insurance(PRE-ORDER-Individual)
     meta:
-      order: 28
+      order: 17
       type: SECONDARY
       hide_actions:
         - search
@@ -836,7 +836,7 @@ flows:
   - type: playground
     id: Claim_Health_Insurance(PRE-ORDER-Individual)
     meta:
-      order: 32
+      order: 15
       type: SECONDARY
       hide_actions:
         - search
@@ -886,7 +886,7 @@ flows:
   - type: playground
     id: Renew_Health_Insurance(PRE-ORDER-Individual)
     meta:
-      order: 33
+      order: 16
       type: SECONDARY
       hide_actions:
         - search
@@ -936,7 +936,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Individual-With-ManualReview)
     meta:
-      order: 3
+      order: 18
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -950,7 +950,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Individual-With-ManualReview)_Offer_Update
     meta:
-      order: 26
+      order: 19
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -962,7 +962,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Individual-With-ManualReview)_Offer_Update_Rejected
     meta:
-      order: 27
+      order: 20
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -974,7 +974,7 @@ flows:
   - type: playground
     id: Payment_Failure_Health_Insurance(PRE-ORDER-Family-With-ManualReview)
     meta:
-      order: 16
+      order: 29
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -985,7 +985,7 @@ flows:
   - type: playground
     id: Payment_Failure_Health_Insurance(PRE-ORDER-Individual-With-ManualReview)
     meta:
-      order: 17
+      order: 21
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -996,7 +996,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Family-Without-CIS)
     meta:
-      order: 18
+      order: 30
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -1007,7 +1007,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Individual-Without-CIS)
     meta:
-      order: 19
+      order: 22
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -1018,7 +1018,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Family-Without-PED)
     meta:
-      order: 20
+      order: 31
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -1029,7 +1029,7 @@ flows:
   - type: playground
     id: Health_Insurance_Application(PRE-ORDER-Individual-Without-PED)
     meta:
-      order: 21
+      order: 23
       type: PRIMARY
     usecase: Health Insurance
     tags:
@@ -1040,7 +1040,7 @@ flows:
   - type: playground
     id: Renew_Health_Insurance(Family)
     meta:
-      order: 9
+      order: 10
       type: SECONDARY
       hide_actions:
         - search2
@@ -1093,7 +1093,7 @@ flows:
   - type: playground
     id: Renew_Health_Insurance(Individual)
     meta:
-      order: 8
+      order: 2
       type: SECONDARY
       hide_actions:
         - search
@@ -1146,7 +1146,7 @@ flows:
   - type: playground
     id: Cancel_Motor_Insurance
     meta:
-      order: 3
+      order: 2
       type: SECONDARY
       hide_actions:
         - search_motor
@@ -1200,7 +1200,7 @@ flows:
   - type: playground
     id: Claim_Motor_Insurance
     meta:
-      order: 2
+      order: 1
       type: SECONDARY
       hide_actions:
         - search_motor
@@ -1339,7 +1339,7 @@ flows:
   - type: playground
     id: Payment_Failure_Motor_Insurance
     meta:
-      order: 5
+      order: 3
       type: SECONDARY
       hide_actions:
         - search_motor
@@ -1492,7 +1492,7 @@ flows:
   - type: playground
     id: Motor_Insurance_Application(PRE-ORDER)
     meta:
-      order: 1
+      order: 5
       type: SECONDARY
       hide_actions:
         - search_motor
