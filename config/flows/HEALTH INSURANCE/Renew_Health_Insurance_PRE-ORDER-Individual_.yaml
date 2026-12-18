@@ -3,10 +3,9 @@ meta:
   version: 2.0.0
   flowId: Renew_Health_Insurance(PRE-ORDER-Individual)
   config_version: 0.0.0001
-  description: An individual completes the pre-order health insurance
-    application through to confirmation, then searches for their policy,
-    completes required information forms, and confirms the renewal of their
-    coverage.
+  description: An individual completes the pre-order health insurance application
+    through to confirmation, then searches for their policy, completes required
+    information forms, and confirms the renewal of their coverage.
   use_case_id: HEALTH INSURANCE
   flowName: Renew Health Insurance(PRE-ORDER-Individual)
 transaction_data:
@@ -100,9 +99,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: search
-            timestamp: 2026-11-26T06:13:17.971Z
+            timestamp: 2026-12-17T11:37:23.450Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: da471342-db36-42be-9a64-518be32afeff
+            message_id: c892c773-1087-4966-a018-2a98ee87c90c
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -132,7 +131,7 @@ steps:
               fulfillment:
                 agent:
                   person:
-                    id: "3423"
+                    id: AT12354
               payment:
                 collected_by: BPP
         type: request
@@ -371,9 +370,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_search
-            timestamp: 2026-11-26T06:13:17.998Z
+            timestamp: 2026-12-17T11:37:23.467Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: da471342-db36-42be-9a64-518be32afeff
+            message_id: c892c773-1087-4966-a018-2a98ee87c90c
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -402,7 +401,7 @@ steps:
               descriptor:
                 name: ABC Insurance Ltd
               providers:
-                - id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                - id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
                   descriptor:
                     name: ABC Insurance Ltd.
                     short_desc: ABC Insurance Ltd. India
@@ -425,7 +424,7 @@ steps:
                         name: Health Insurance
                         code: HEALTH_INSURANCE
                   items:
-                    - id: 6bae9e47-397f-4cd2-9e47-ed9b9db530b8
+                    - id: c1c8f06c-3e59-456a-91f5-a502c2735b15
                       category_ids:
                         - C1
                         - C3
@@ -524,7 +523,7 @@ steps:
                           headings:
                             - INSURED_PERSONAL_DETAILS
                         form:
-                          id: 44421312-9b3b-47a4-9ed9-a79551089772
+                          id: 617a90e8-f0bd-46ce-912c-da4fb2efd4aa
                           mime_type: text/html
                           url: undefined/forms/ONDC:FIS13/individual_information_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined
                           resubmit: true
@@ -553,11 +552,11 @@ steps:
                                 code: OFFLINE_CONTRACT
                               value: "true"
                   fulfillments:
-                    - id: 9ddb405c-ab4d-4b66-bd94-617a3acf700e
+                    - id: 352d8cab-bd22-4f2e-bd79-c90f4dd529f5
                       type: POLICY
                       agent:
                         person:
-                          id: "3423"
+                          id: AT12354
         type: request
         description: The BPP responds to the initial search with a catalog containing
           available health insurance providers, their products, fulfillment
@@ -586,16 +585,17 @@ steps:
         payload:
           firstName: Nikita
           lastName: Sharma
-          dob: 2026-11-05
+          dob: 2026-12-01
           gender: female
           PED: Yes
           phone: "9920294029"
           email: nikita.sharma@test.com
-          amount: "40000"
+          amount: "78888"
           panIndia: on
           height: "150"
-          weight: "60"
+          weight: "61"
           pincode: "134242"
+          diabetes: on
           panValue: AKHSB1234J
           formId: <%= formId %>
           transactionId: <%= JSON.parse(submissionData).transaction_id %>
@@ -703,9 +703,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: search
-            timestamp: 2026-11-26T06:13:52.109Z
+            timestamp: 2026-12-17T11:38:03.417Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: a43337f3-3e1b-41ad-bc00-7ca2750116ef
+            message_id: 2155cf93-c94c-4316-8522-8ff77b7d1c84
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -725,10 +725,10 @@ steps:
                   - id: item5678
                     xinput:
                       form:
-                        id: 44421312-9b3b-47a4-9ed9-a79551089772
+                        id: 617a90e8-f0bd-46ce-912c-da4fb2efd4aa
                       form_response:
                         status: SUCCESS
-                        submission_id: c7649eae-863f-457d-91f0-1b15acf33ed1
+                        submission_id: 0545c507-6b94-4e39-8eea-f52554392e40
               payment:
                 collected_by: BPP
               category:
@@ -749,7 +749,7 @@ steps:
               fulfillment:
                 agent:
                   person:
-                    id: "3423"
+                    id: AT12354
         type: request
         description: The BAP initiates a search request to discover available health
           insurance providers and plans for the specified geographic location
@@ -1254,9 +1254,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_search
-            timestamp: 2026-11-26T06:13:52.123Z
+            timestamp: 2026-12-17T11:38:03.461Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: a43337f3-3e1b-41ad-bc00-7ca2750116ef
+            message_id: 2155cf93-c94c-4316-8522-8ff77b7d1c84
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -1294,9 +1294,9 @@ steps:
                     images:
                       - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                         size_type: xs
-                  id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                  id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
                   items:
-                    - id: 6bae9e47-397f-4cd2-9e47-ed9b9db530b8
+                    - id: c1c8f06c-3e59-456a-91f5-a502c2735b15
                       category_ids:
                         - C1
                         - C3
@@ -1398,8 +1398,8 @@ steps:
                           price:
                             value: "100"
                             currency: INR
-                    - id: 5a74ecd4-149a-4c5c-8440-2cd40bd6b435
-                      parent_item_id: 6bae9e47-397f-4cd2-9e47-ed9b9db530b8
+                    - id: 907ccc80-512f-40e1-98f3-7bfdd9cb4936
+                      parent_item_id: c1c8f06c-3e59-456a-91f5-a502c2735b15
                       category_ids:
                         - C1
                         - C3
@@ -1552,8 +1552,8 @@ steps:
                           price:
                             value: "100"
                             currency: INR
-                    - id: df8487a0-db52-4d67-8dab-ed9c70077bc2
-                      parent_item_id: 6bae9e47-397f-4cd2-9e47-ed9b9db530b8
+                    - id: 09968f3c-1596-49c4-8fbb-3c1a2559e812
+                      parent_item_id: c1c8f06c-3e59-456a-91f5-a502c2735b15
                       category_ids:
                         - C1
                         - C3
@@ -1707,11 +1707,11 @@ steps:
                                 code: OFFLINE_CONTRACT
                               value: "true"
                   fulfillments:
-                    - id: d01d17f4-6ccd-463e-b01f-2a8850a9e72e
+                    - id: ed13c899-9060-48c8-873c-0952ffe6438c
                       type: POLICY
                       agent:
                         person:
-                          id: "3423"
+                          id: AT12354
               tags:
                 - descriptor:
                     code: BPP_TERMS
@@ -1825,9 +1825,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: select
-            timestamp: 2026-11-26T06:13:55.642Z
+            timestamp: 2026-12-17T11:38:05.002Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: ed78799d-fab7-4191-a4b0-d908a387e67e
+            message_id: 4ffb092f-3976-4ad3-b7ec-feeaed19b0ea
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -1896,7 +1896,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
               provider:
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
         type: request
         description: The BAP selects a specific Health Insurance offer from the
           personalized quotes returned by the BPP, indicating the applicant's
@@ -2104,9 +2104,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_select
-            timestamp: 2026-11-26T06:13:55.657Z
+            timestamp: 2026-12-17T11:38:05.057Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: ed78799d-fab7-4191-a4b0-d908a387e67e
+            message_id: 4ffb092f-3976-4ad3-b7ec-feeaed19b0ea
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -2191,7 +2191,7 @@ steps:
                         - PED
                         - EKYC
                     form:
-                      id: a4666089-2dc1-4277-9542-62e5e32f3911
+                      id: 7dd7db59-4759-4c3d-aec5-03dda76f569b
                       mime_type: text/html
                       url: undefined/forms/ONDC:FIS13/ped_details_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined
                       resubmit: true
@@ -2257,9 +2257,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -2294,11 +2294,11 @@ steps:
                   value: "2900"
                 ttl: P15D
               fulfillments:
-                - id: d01d17f4-6ccd-463e-b01f-2a8850a9e72e
+                - id: ed13c899-9060-48c8-873c-0952ffe6438c
                   type: POLICY
                   agent:
                     person:
-                      id: "3423"
+                      id: AT12354
         type: request
         description: The BPP acknowledges the selected Health Insurance offer and
           returns an updated quote along with the Pre-Existing Disease (PED)
@@ -2417,9 +2417,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: select
-            timestamp: 2026-11-26T06:13:58.122Z
+            timestamp: 2026-12-17T11:38:07.070Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: 9773afaa-2626-47c7-b1d1-002a687a6790
+            message_id: ae4a4632-0313-4479-aef2-5b6dd2459c67
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -2438,10 +2438,10 @@ steps:
                   parent_item_id: I1
                   xinput:
                     form:
-                      id: a4666089-2dc1-4277-9542-62e5e32f3911
+                      id: 7dd7db59-4759-4c3d-aec5-03dda76f569b
                     form_response:
                       status: SUCCESS
-                      submission_id: bfbe7108-fecf-4a1e-8319-7be70b8049a5
+                      submission_id: 6fcfcc53-3007-400b-9ff0-0ee6845f7df5
                   add_ons:
                     - id: A1
                       descriptor:
@@ -2494,7 +2494,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
               provider:
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
         type: request
         description: The BAP selects a specific health insurance provider and associated
           coverage items from the available options. This selection captures the
@@ -2564,9 +2564,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_select
-            timestamp: 2026-11-26T06:13:58.136Z
+            timestamp: 2026-12-17T11:38:07.143Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: 9773afaa-2626-47c7-b1d1-002a687a6790
+            message_id: ae4a4632-0313-4479-aef2-5b6dd2459c67
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -2651,7 +2651,7 @@ steps:
                         - PED
                         - EKYC
                     form:
-                      id: 3cebab57-f641-4b73-8dde-e32da274cf71
+                      id: 993e4985-5ab8-4fe6-9b21-4f74b43e04f7
                       mime_type: application/html
                       url: undefined/forms/ONDC:FIS13/Ekyc_details_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
                       resubmit: true
@@ -2717,9 +2717,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -2754,11 +2754,11 @@ steps:
                   value: "2900"
                 ttl: P15D
               fulfillments:
-                - id: d01d17f4-6ccd-463e-b01f-2a8850a9e72e
+                - id: ed13c899-9060-48c8-873c-0952ffe6438c
                   type: POLICY
                   agent:
                     person:
-                      id: "3423"
+                      id: AT12354
         type: request
         description: The BPP confirms the customer's selected insurance provider and
           items, responding with the finalized pricing quote, e-KYC form
@@ -2843,9 +2843,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_status
-            timestamp: 2026-11-26T06:14:00.791Z
+            timestamp: 2026-12-17T11:38:09.323Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: 0b5e65e2-9b0c-48ab-89dc-c563da63aacc
+            message_id: 596ecfff-063a-44b7-8f3d-732141cb7bb2
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -2920,10 +2920,10 @@ steps:
                     label: TENURE
                   xinput:
                     form:
-                      id: 3cebab57-f641-4b73-8dde-e32da274cf71
+                      id: 993e4985-5ab8-4fe6-9b21-4f74b43e04f7
                     form_response:
                       status: SUCCESS
-                      submission_id: 44eb7b62-783e-4390-8d2b-2b2293172c83
+                      submission_id: 1a81b7fb-d8b4-4bf0-84dc-94b10fc0f3f0
                   add_ons:
                     - id: A1
                       descriptor:
@@ -2984,9 +2984,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -3021,11 +3021,11 @@ steps:
                   value: "2900"
                 ttl: P15D
               fulfillments:
-                - id: d01d17f4-6ccd-463e-b01f-2a8850a9e72e
+                - id: ed13c899-9060-48c8-873c-0952ffe6438c
                   type: POLICY
                   agent:
                     person:
-                      id: "3423"
+                      id: AT12354
         type: request
         description: The BPP sends an unsolicited status notification to the BAP
           confirming the health insurance order with order ID, selected provider
@@ -3103,9 +3103,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: init
-            timestamp: 2026-11-26T06:14:00.832Z
+            timestamp: 2026-12-17T11:38:09.391Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: afce65ce-3989-4892-b075-5238fe9e5ef0
+            message_id: 580e6ec0-a386-42b8-9dde-4f067c8c4ea3
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -3131,10 +3131,10 @@ steps:
                   parent_item_id: I1
                   xinput:
                     form:
-                      id: 3cebab57-f641-4b73-8dde-e32da274cf71
+                      id: 993e4985-5ab8-4fe6-9b21-4f74b43e04f7
                     form_response:
                       status: SUCCESS
-                      submission_id: 44eb7b62-783e-4390-8d2b-2b2293172c83
+                      submission_id: 1a81b7fb-d8b4-4bf0-84dc-94b10fc0f3f0
                   add_ons:
                     - id: A1
                       descriptor:
@@ -3187,7 +3187,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
               provider:
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               payments:
                 - collected_by: BPP
                   status: NOT-PAID
@@ -3295,9 +3295,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_init
-            timestamp: 2026-11-26T06:14:00.873Z
+            timestamp: 2026-12-17T11:38:09.455Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: afce65ce-3989-4892-b075-5238fe9e5ef0
+            message_id: 580e6ec0-a386-42b8-9dde-4f067c8c4ea3
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -3316,11 +3316,11 @@ steps:
                     contact:
                       email: joe.adam@abc.org
                       phone: +91-9999999999
-                  id: 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
-                      id: "3423"
+                      id: AT12354
               items:
                 - category_ids:
                     - C1
@@ -3392,7 +3392,7 @@ steps:
                         - PROPOSER_DETAILS
                         - NOMINEE_DETAILS
                     form:
-                      id: f33944f0-b28b-40a6-85ee-59b80fbf4954
+                      id: 46b19c13-7801-4e52-84fe-ed7513fa638d
                       mime_type: text/html
                       url: undefined/forms/ONDC:FIS13/Proposer_Details_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined
                       resubmit: true
@@ -3450,7 +3450,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
                   fulfillment_ids:
-                    - 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
               payments:
                 - collected_by: BPP
                   status: NOT-PAID
@@ -3460,7 +3460,7 @@ steps:
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                  id: cd9c5288-7f06-40ee-b222-f73bbb472959
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
               provider:
                 descriptor:
                   long_desc: ABC Insurance Ltd. Deals in multiple Insurance Services like Health,
@@ -3470,9 +3470,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -3549,13 +3549,13 @@ steps:
         payload:
           firstName: Nikita
           lastName: Sharma
-          address: house 2
-          dob: 2026-11-17
+          address: house 5
+          dob: 2026-12-14
           gender: female
           politicallyExposedPerson: on
           email: nikita.sharma@test.com
           phone: "9920294029"
-          gstin: 29AABCU9603R1ZV
+          gstin: ""
           weight: "60"
           height: "150"
           relation: self
@@ -3620,9 +3620,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: init
-            timestamp: 2026-11-26T06:14:42.187Z
+            timestamp: 2026-12-17T11:38:36.501Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: ddb7254c-6f40-48f1-a3e7-f910fa67ce96
+            message_id: d3e5d3b7-6ad8-4382-a211-dd87f1029caf
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -3643,17 +3643,17 @@ steps:
                       phone: +91-9999999999
                     person:
                       name: Joe Adam
-                  id: 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
               items:
                 - id: CHILD_ITEM_ID_I1
                   parent_item_id: I1
                   xinput:
                     form:
-                      id: f33944f0-b28b-40a6-85ee-59b80fbf4954
+                      id: 46b19c13-7801-4e52-84fe-ed7513fa638d
                     form_response:
                       status: SUCCESS
-                      submission_id: e960c5b1-b2d0-43ad-895f-f166faf4eac9
+                      submission_id: 16cebea7-f246-4067-a8fe-b693023c9512
                   add_ons:
                     - id: A1
                       descriptor:
@@ -3706,7 +3706,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
               provider:
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               payments:
                 - collected_by: BPP
                   status: NOT-PAID
@@ -3792,9 +3792,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_init
-            timestamp: 2026-11-26T06:14:42.238Z
+            timestamp: 2026-12-17T11:38:36.577Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: ddb7254c-6f40-48f1-a3e7-f910fa67ce96
+            message_id: d3e5d3b7-6ad8-4382-a211-dd87f1029caf
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -3813,11 +3813,11 @@ steps:
                     contact:
                       email: joe.adam@abc.org
                       phone: +91-9999999999
-                  id: 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
-                      id: "3423"
+                      id: AT12354
               items:
                 - category_ids:
                     - C1
@@ -3890,7 +3890,7 @@ steps:
                         - PROPOSER_DETAILS
                         - NOMINEE_DETAILS
                     form:
-                      id: dba5eaef-ec11-483b-86a6-a45542f4f310
+                      id: e06e8c5d-22e0-4f58-9815-c3a9bedca231
                       mime_type: text/html
                       url: undefined/forms/ONDC:FIS13/nominee_details_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined
                       resubmit: true
@@ -3947,7 +3947,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
                   fulfillment_ids:
-                    - 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
               payments:
                 - collected_by: BPP
                   status: NOT-PAID
@@ -3957,7 +3957,7 @@ steps:
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                  id: cd9c5288-7f06-40ee-b222-f73bbb472959
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
                   url: undefined/forms/ONDC:FIS13/payment_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
               provider:
                 descriptor:
@@ -3968,9 +3968,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -4046,7 +4046,7 @@ steps:
         payload:
           nominee1_firstName: NIKITA
           nominee1_lastName: sharma
-          nominee1_dob: 2026-11-04
+          nominee1_dob: 2026-12-08
           nominee1_relation: other
           nominee2_firstName: ""
           nominee2_lastName: ""
@@ -4127,9 +4127,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_status
-            timestamp: 2026-11-26T06:14:53.400Z
+            timestamp: 2026-12-17T11:38:46.544Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: 14e92d67-fcd8-4b21-9c2f-37819cc11aee
+            message_id: 2df422b8-e464-48bb-9582-0777c03e8548
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -4148,11 +4148,11 @@ steps:
                     contact:
                       email: joe.adam@abc.org
                       phone: +91-9999999999
-                  id: 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
-                      id: "3423"
+                      id: AT12354
               items:
                 - category_ids:
                     - C1
@@ -4225,7 +4225,7 @@ steps:
                         - PROPOSER_DETAILS
                         - NOMINEE_DETAILS
                     form:
-                      id: dba5eaef-ec11-483b-86a6-a45542f4f310
+                      id: e06e8c5d-22e0-4f58-9815-c3a9bedca231
                       mime_type: text/html
                       url: undefined/forms/ONDC:FIS13/nominee_details_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined
                       resubmit: true
@@ -4282,7 +4282,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
                   fulfillment_ids:
-                    - 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
               payments:
                 - collected_by: BPP
                   status: PAID
@@ -4292,8 +4292,8 @@ steps:
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                    transaction_id: a9600eef-4c28-4f93-9168-3682b4e0cf92
-                  id: cd9c5288-7f06-40ee-b222-f73bbb472959
+                    transaction_id: ae0271ac-1040-46d7-800f-151857775fae
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
               provider:
                 descriptor:
                   long_desc: ABC Insurance Ltd. Deals in multiple Insurance Services like Health,
@@ -4303,9 +4303,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -4412,9 +4412,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: confirm
-            timestamp: 2026-11-26T06:14:53.423Z
+            timestamp: 2026-12-17T11:38:46.626Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: 32641646-6265-4f43-86a7-bb4819354d56
+            message_id: e24c9f82-b172-497d-9976-c51b42eefa26
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -4435,20 +4435,20 @@ steps:
                       phone: +91-9999999999
                     person:
                       name: Joe Adam
-                  id: 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
-                      id: "3423"
+                      id: AT12354
               items:
                 - id: CHILD_ITEM_ID_I1
                   parent_item_id: I1
                   xinput:
                     form:
-                      id: dba5eaef-ec11-483b-86a6-a45542f4f310
+                      id: e06e8c5d-22e0-4f58-9815-c3a9bedca231
                     form_response:
                       status: SUCCESS
-                      submission_id: 5d2f8564-91fb-484e-bbeb-9e066b9e739e
+                      submission_id: 2a9b1a51-fa49-4726-8cd2-4b4dfd94ceaf
                   add_ons:
                     - id: A1
                       descriptor:
@@ -4501,7 +4501,7 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
               provider:
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               payments:
                 - collected_by: BPP
                   status: PAID
@@ -4511,8 +4511,8 @@ steps:
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                    transaction_id: a9600eef-4c28-4f93-9168-3682b4e0cf92
-                  id: cd9c5288-7f06-40ee-b222-f73bbb472959
+                    transaction_id: ae0271ac-1040-46d7-800f-151857775fae
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
               tags:
                 - descriptor:
                     code: BAP_TERMS
@@ -4537,7 +4537,7 @@ steps:
                         code: OFFLINE_CONTRACT
                       value: "true"
               quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -4664,9 +4664,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_confirm
-            timestamp: 2026-11-26T06:14:53.470Z
+            timestamp: 2026-12-17T11:38:46.677Z
             transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
-            message_id: 32641646-6265-4f43-86a7-bb4819354d56
+            message_id: e24c9f82-b172-497d-9976-c51b42eefa26
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -4685,317 +4685,7 @@ steps:
                     contact:
                       email: joe.adam@abc.org
                       phone: +91-9999999999
-                  id: 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
-                  type: POLICY
-                  agent:
-                    person:
-                      id: "3423"
-                  state:
-                    descriptor:
-                      code: GRANTED
-              items:
-                - descriptor:
-                    name: Health Gain Plus Individual
-                    short_desc: ABC Individaul Health Insurance Class A with custom addon
-                  id: CHILD_ITEM_ID_I1
-                  parent_item_id: I1
-                  price:
-                    currency: INR
-                    value: "900"
-                  tags:
-                    - descriptor:
-                        name: General Information
-                        code: GENERAL_INFO
-                      list:
-                        - descriptor:
-                            code: COVERAGE_AMOUNT
-                          value: "10000000"
-                        - descriptor:
-                            code: CO_PAYMENT
-                          value: Yes
-                        - descriptor:
-                            code: ROOM_RENT_CAP
-                          value: "25000"
-                        - descriptor:
-                            code: RESTORATION_BENEFIT
-                          value: No
-                        - descriptor:
-                            code: CLAIM_SETTLEMENT_RATIO
-                          value: "0.8"
-                        - descriptor:
-                            code: PRE_HOSPITALIZATION_COVERAGE_DAYS
-                          value: "2"
-                        - descriptor:
-                            code: POST_HOSPITALIZATION_COVERAGE_DAYS
-                          value: "5"
-                        - descriptor:
-                            code: MATERNITY_COVERAGE
-                          value: Yes
-                        - descriptor:
-                            code: INITIAL_WAITING_PERIOD
-                          value: No
-                        - descriptor:
-                            code: CASHLESS_HOSPITALS
-                          value: "50"
-                        - descriptor:
-                            code: ROOM_CATEGORY
-                          value: Deluxe
-                        - descriptor:
-                            code: PROPOSAL_ID
-                          value: ""
-                        - descriptor:
-                            code: UIN
-                          value: 512N314V02
-                  time:
-                    duration: P1Y
-                    label: TENURE
-                  add_ons:
-                    - id: A1
-                      descriptor:
-                        name: Consumables Cover
-                        code: CONSUMABLES_COVER
-                      quantity:
-                        selected:
-                          count: 1
-                      price:
-                        currency: INR
-                        value: "900"
-                      tags:
-                        - descriptor:
-                            name: BAP Inputs
-                            code: BAP_INPUTS
-                          list:
-                            - descriptor:
-                                code: SUM_INSURED
-                              value: "50000"
-                            - descriptor:
-                                code: NOMINEE_DETAILS
-                                short_desc: Describes the format as 'Salutation | First Name | Middle Name |
-                                  Last Name | Relationship | Contact Number'
-                                  represents a full name structure, where the
-                                  values are separated by a pipe (|) symbol
-                              value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
-                    - id: A2
-                      descriptor:
-                        name: Depreciation Cover
-                        code: DEPRECIATION_COVER
-                      quantity:
-                        selected:
-                          count: 2
-                      price:
-                        currency: INR
-                        value: "1000"
-                      tags:
-                        - descriptor:
-                            name: BAP Inputs
-                            code: BAP_INPUTS
-                          list:
-                            - descriptor:
-                                code: SUM_INSURED
-                              value: "50000"
-                            - descriptor:
-                                code: NOMINEE_DETAILS
-                                short_desc: Describes the format as 'Salutation | First Name | Middle Name |
-                                  Last Name | Relationship | Contact Number'
-                                  represents a full name structure, where the
-                                  values are separated by a pipe (|) symbol
-                              value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
-                  fulfillment_ids:
-                    - 1a88faf7-ea4c-40b9-bbf4-26c4bd819852
-              id: 457ef8a2-249b-4555-90cf-4ec8033576c3
-              payments:
-                - collected_by: BPP
-                  status: PAID
-                  type: PRE-ORDER
-                  params:
-                    bank_account_number: "1800002341"
-                    bank_code: SBIN0001234
-                    currency: INR
-                    amount: "2900"
-                    transaction_id: a9600eef-4c28-4f93-9168-3682b4e0cf92
-                  id: cd9c5288-7f06-40ee-b222-f73bbb472959
-              provider:
-                descriptor:
-                  long_desc: ABC Insurance Ltd. Deals in multiple Insurance Services like Health,
-                    Motor, Marine etc
-                  name: ABC Insurance Ltd.
-                  short_desc: "ABC Insurance Ltd. India "
-                  images:
-                    - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
-                      size_type: xs
-                id: fe2b5e67-ee2b-4895-8440-b2a5c378e8f8
-              quote:
-                id: cf56d3ae-18ce-4eff-bf6b-a624c11cc8fc
-                breakup:
-                  - price:
-                      value: "900"
-                      currency: INR
-                    title: BASE_PRICE
-                  - price:
-                      value: "50"
-                      currency: INR
-                    title: CONVIENCE_FEE
-                  - price:
-                      value: "40"
-                      currency: INR
-                    title: TAX
-                  - price:
-                      value: "10"
-                      currency: INR
-                    title: PROCESSING_FEE
-                  - title: ADD_ONS
-                    item:
-                      id: A1
-                    price:
-                      currency: INR
-                      value: "900"
-                  - title: ADD_ONS
-                    item:
-                      id: A2
-                    price:
-                      currency: INR
-                      value: "1000"
-                price:
-                  currency: INR
-                  value: "2900"
-                ttl: P15D
-              status: ACTIVE
-              documents:
-                - descriptor:
-                    code: POLICY_DOC
-                    name: Insurance Policy Document
-                    short_desc: Download your digitally signed policy document here
-                    long_desc: Download you digitally signed policy document here. This document is
-                      password protected. To open this document, please type in
-                      your password in DDMMMYYYYXXXX format where DDMMMYYYY
-                      represents your date of birth, and XXXX represents the
-                      first four letters of your name
-                  mime_type: application/pdf
-                  url: https://abcinsurance.com/policies/O1.pdf
-                - descriptor:
-                    code: CLAIM_DOC
-                    name: Claim Insurance Policy
-                    short_desc: Buyer can claim their insurance by visiting the below url
-                    long_desc: Buyer can claim their insurance by visiting the below url
-                  mime_type: application/html
-                  url: https://abcinsurance.com/claim-policy/
-                - descriptor:
-                    code: RENEW_DOC
-                    name: Renew Insurance Policy
-                    short_desc: Buyer can renew their insurance by visiting the below url
-                    long_desc: Buyer can easily renew their insurance policies by visiting the
-                      following URL
-                  mime_type: application/html
-                  url: https://abcinsurance.com/renew-policy/
-              updated_at: 2026-11-26T06:14:53.471Z
-              cancellation_terms:
-                - external_ref:
-                    mimetype: text/html,
-                    url: https://fis.test.bpp.io/cancellation-terms
-              tags:
-                - descriptor:
-                    code: BAP_TERMS
-                    name: BAP Terms of Engagement
-                  display: false
-                  list:
-                    - descriptor:
-                        code: STATIC_TERMS
-                      value: https://api.example-bap.com/booking/terms
-                    - descriptor:
-                        code: OFFLINE_CONTRACT
-                      value: "true"
-                - descriptor:
-                    code: BPP_TERMS
-                    name: BPP Terms of Engagement
-                  display: false
-                  list:
-                    - descriptor:
-                        code: STATIC_TERMS
-                      value: https://api.example-bap.com/booking/terms
-                    - descriptor:
-                        code: OFFLINE_CONTRACT
-                      value: "true"
-              created_at: 2026-11-26T06:14:53.471Z
-        type: request
-        description: The BPP confirms the health insurance order with the BAP,
-          signifying acceptance and completion of the pre-order application.
-          This callback response finalizes the order confirmation initiated by
-          the BAP.
-  - api: on_update
-    action_id: on_update_unsolicited
-    owner: BPP
-    responseFor: null
-    unsolicited: true
-    description: The BPP notifies the BAP of the health insurance claim processing
-      status with the order confirmation and references to the claim and renewal
-      form documents.
-    mock:
-      generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogVGhpcyBmdW5jdGlvbiBhbGxvd3MgY3VzdG9taXphdGlvbiBvZiB0aGUgZGVmYXVsdCBwYXlsb2FkIHVzaW5nIHNlc3Npb24gZGF0YQogKiBmcm9tIHByZXZpb3VzIHN0ZXBzIGFuZCB1c2VyIGlucHV0cy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSBkZWZhdWx0UGF5bG9hZCAtIFRoZSBiYXNlIHBheWxvYWQgb2JqZWN0IHdpdGggY29udGV4dCBhbHJlYWR5IHBvcHVsYXRlZC4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhLnVzZXJfaW5wdXRzIC0gVXNlci1wcm92aWRlZCBpbnB1dCB2YWx1ZXMgZm9yIHRoaXMgc3RlcC4KICogQHBhcmFtIHsqfSBzZXNzaW9uRGF0YS5ba2V5XSAtIEFueSBzYXZlZCBkYXRhIGZyb20gcHJldmlvdXMgc3RlcHMgKGRlZmluZWQgaW4gc2F2ZURhdGEgY29uZmlnKS4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZShkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKCgogCiAgaWYoc2Vzc2lvbkRhdGEub3JkZXIpewogZGVmYXVsdFBheWxvYWQubWVzc2FnZS5vcmRlciA9IHNlc3Npb25EYXRhLm9yZGVyWzBdOwp9CgogIC8vIFNldCBjcmVhdGVkX2F0IGFuZCB1cGRhdGVkX2F0IHRvIGN1cnJlbnQgZGF0ZQogICBpZiAoZGVmYXVsdFBheWxvYWQubWVzc2FnZT8ub3JkZXIpIHsKICAgICBpZiAoZGVmYXVsdFBheWxvYWQubWVzc2FnZS5vcmRlci5jcmVhdGVkX2F0KSB7CiAgICAgICAgIGRlbGV0ZSBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlLm9yZGVyLmNyZWF0ZWRfYXQ7CiAgICB9CiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCk7CiAgICAgIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuY3JlYXRlZF9hdCA9IG5vdzsKICAgICAgZGVmYXVsdFBheWxvYWQubWVzc2FnZS5vcmRlci51cGRhdGVkX2F0ID0gbm93OwogIH0KCgoKCgogIC8vIFVwZGF0ZSBkb2N1bWVudCBVUkxzIHRvIHVzZSBkeW5hbWljIGZvcm0gc2VydmljZSBVUkxzCmlmIChkZWZhdWx0UGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8uZG9jdW1lbnRzKSB7CiAgICBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlLm9yZGVyLmRvY3VtZW50cyA9IGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuZG9jdW1lbnRzLm1hcCgoZG9jKSA9PiB7CiAgICAgICAKICAgICAgaWYgKGRvYy5kZXNjcmlwdG9yPy5jb2RlID09PSAnUkVORVdfRE9DJyAmJiBkb2MubWltZV90eXBlID09PSAnYXBwbGljYXRpb24vaHRtbCcgKSB7CiAgICAgICAgY29uc3QgdXJsID0gY3JlYXRlRm9ybVVSTCgiT05EQzpGSVMxMyIsInJlbmV3X2Zvcm0iLHNlc3Npb25EYXRhKSsnJmJhcF91cmk9JyArIGVuY29kZVVSSUNvbXBvbmVudChkZWZhdWx0UGF5bG9hZC5jb250ZXh0LmJhcF91cmkpOwogICAgICAgIGRvYy51cmwgPSB1cmw7CiAgICAgIH0KICAgICAgcmV0dXJuIGRvYzsKICAgIH0pOwogIH0KIAoKIAoKICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7Cn0=
-      validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSB0YXJnZXRQYXlsb2FkIC0gVGhlIGluY29taW5nIHJlcXVlc3QgcGF5bG9hZCB0byB2YWxpZGF0ZS4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogICBjb25zdCBvcmRlciA9IHRhcmdldFBheWxvYWQ/Lm1lc3NhZ2U/Lm9yZGVyOwoKICBpZiAoIW9yZGVyPy5pZCkgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBvcmRlci5pZCIKICAgIH07CiAgfQoKICBpZiAoIW9yZGVyPy5mdWxmaWxsbWVudHM/LlswXT8uc3RhdGU/LmRlc2NyaXB0b3I/LmNvZGUpIHsKICAgIHJldHVybiB7CiAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgY29kZTogNDAwLAogICAgICBkZXNjcmlwdGlvbjogIk1pc3NpbmcgZnVsZmlsbG1lbnQgc3RhdGUiCiAgICB9OwogIH0KCiAgaWYgKAogICAgb3JkZXIuZnVsZmlsbG1lbnRzWzBdLnN0YXRlLmRlc2NyaXB0b3IuY29kZSAhPT0gIkdSQU5URUQiCiAgKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJGdWxmaWxsbWVudCBzdGF0ZSBtdXN0IGJlIEdSQU5URUQiCiAgICB9OwogIH0KCiAgaWYgKCFvcmRlcj8ucGF5bWVudHM/LlswXT8uc3RhdHVzKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJNaXNzaW5nIHBheW1lbnQgc3RhdHVzIgogICAgfTsKICB9CgogIGlmIChvcmRlci5wYXltZW50c1swXS5zdGF0dXMgIT09ICJQQUlEIikgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAiUGF5bWVudCBzdGF0dXMgbXVzdCBiZSBQQUlEIgogICAgfTsKICB9CgogIGlmICghb3JkZXI/LnBheW1lbnRzPy5bMF0/LnBhcmFtcz8udHJhbnNhY3Rpb25faWQpIHsKICAgIHJldHVybiB7CiAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgY29kZTogNDAwLAogICAgICBkZXNjcmlwdGlvbjogIk1pc3NpbmcgcGF5bWVudCB0cmFuc2FjdGlvbl9pZCIKICAgIH07CiAgfQoKICBpZiAoIW9yZGVyPy5jcmVhdGVkX2F0KSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJNaXNzaW5nIG9yZGVyLmNyZWF0ZWRfYXQiCiAgICB9OwogIH0KCiAgaWYgKCFvcmRlcj8udXBkYXRlZF9hdCkgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBvcmRlci51cGRhdGVkX2F0IgogICAgfTsKICB9CiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9Owp9
-      requirements: LyoqCiAqIENoZWNrcyBpZiB0aGUgcmVxdWlyZW1lbnRzIGZvciBwcm9jZWVkaW5nIHdpdGggdGhlIEFQSSBjYWxsIGFyZSBtZXQuCiAqIAogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiAKICogQHJldHVybnMge09iamVjdH0geyB2YWxpZDogYm9vbGVhbiwgY29kZTogbnVtYmVyLCBkZXNjcmlwdGlvbjogc3RyaW5nIH0KICovCmZ1bmN0aW9uIG1lZXRzUmVxdWlyZW1lbnRzKHNlc3Npb25EYXRhKSB7CiAgaWYgKCFzZXNzaW9uRGF0YS5vbl9jb25maXJtX29yZGVyKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJvbl9jb25maXJtX29yZGVyIGlzIHJlcXVpcmVkIgogICAgfTsKICB9CgogIGlmICghc2Vzc2lvbkRhdGEudHJhbnNhY3Rpb25JZCkgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAidHJhbnNhY3Rpb25faWQgaXMgcmVxdWlyZWQiCiAgICB9OwogIH0KCiAgaWYgKCFzZXNzaW9uRGF0YS5sYXRlc3RNZXNzYWdlX2lkKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJtZXNzYWdlX2lkIGlzIHJlcXVpcmVkIgogICAgfTsKICB9CiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJSZXF1aXJlbWVudHMgbWV0IiB9Owp9
-      defaultPayload:
-        context:
-          domain: ONDC:FIS13
-          action: on_update
-          timestamp: 2026-05-13T07:47:45.673Z
-          transaction_id: 878dadad-4264-45c3-8391-4e77af4f341b
-          message_id: b1a8e91a-19a4-4fe8-a254-4a5474299e4b
-          bap_id: bap.example.com
-          bap_uri: https://bap.example.com
-          ttl: PT30S
-          bpp_id: bpp.example.com
-          bpp_uri: https://bpp.example.com
-          version: 2.0.0
-          location:
-            country:
-              code: IND
-            city:
-              code: "*"
-        message:
-          order: {}
-      saveData:
-        transactionId: $.context.transaction_id
-        latestMessage_id: $.context.message_id
-        latestTimestamp: $.context.timestamp
-        bapId: $.context.bap_id
-        bapUri: $.context.bap_uri
-        bppId: $.context.bpp_id
-        bppUri: $.context.bpp_uri
-        city_code: $.context.location.city.code
-        order: $.message.order
-        fulfillment_id: $.message.order.fulfillments[0].id
-        second_fulfillment_id: $.message.order.fulfillments[1].id
-        claim_form: $.message.order.documents[?(@.descriptor.code=='CLAIM_DOC')].url
-        renew_form: $.message.order.documents[?(@.descriptor.code=='RENEW_DOC')].url
-      inputs: {}
-    examples:
-      - name: example for on_update
-        payload:
-          context:
-            domain: ONDC:FIS13
-            action: on_update
-            timestamp: 2026-11-26T10:54:02.822Z
-            transaction_id: d93f5079-c9f8-493f-94e2-f64af6bf56d8
-            message_id: dc814d47-420b-4c07-bd72-6a46950c6418
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
-            ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
-            version: 2.0.0
-            location:
-              country:
-                code: IND
-              city:
-                code: "*"
-          message:
-            order:
-              fulfillments:
-                - customer:
-                    contact:
-                      email: joe.adam@abc.org
-                      phone: +91-9999999999
-                  id: b760a2b3-b2a8-45e7-8935-ed1697da4768
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
@@ -5111,19 +4801,19 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
                   fulfillment_ids:
-                    - b760a2b3-b2a8-45e7-8935-ed1697da4768
-              id: 0c5f5499-3ca9-440b-ada7-dfe166e00bdb
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
+              id: 9dc80b70-61ac-4f83-85e5-cb66bf814553
               payments:
                 - collected_by: BPP
                   status: PAID
-                  type: PRE-FULFILLMENT
+                  type: PRE-ORDER
                   params:
                     bank_account_number: "1800002341"
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                    transaction_id: 379a12b9-12de-4b1c-8d4a-90b28c561ed0
-                  id: dde84ff4-bc24-46cc-a638-b1f2c846258c
+                    transaction_id: ae0271ac-1040-46d7-800f-151857775fae
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
               provider:
                 descriptor:
                   long_desc: ABC Insurance Ltd. Deals in multiple Insurance Services like Health,
@@ -5133,9 +4823,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: f4af776e-8b18-4a5a-97e8-3557fcc27ef5
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: 2eac0fa2-bd2e-4ede-a7ef-9e6e90225ef8
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -5196,8 +4886,8 @@ steps:
                     long_desc: Buyer can easily renew their insurance policies by visiting the
                       following URL
                   mime_type: application/html
-                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=d93f5079-c9f8-493f-94e2-f64af6bf56d8&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
-              updated_at: 2026-11-26T10:54:02.824Z
+                  url: https://abcinsurance.com/renew-policy/
+              updated_at: 2026-12-17T11:38:46.679Z
               cancellation_terms:
                 - external_ref:
                     mimetype: text/html,
@@ -5225,7 +4915,317 @@ steps:
                     - descriptor:
                         code: OFFLINE_CONTRACT
                       value: "true"
-              created_at: 2026-11-26T10:54:02.824Z
+              created_at: 2026-12-17T11:38:46.679Z
+        type: request
+        description: The BPP confirms the health insurance order with the BAP,
+          signifying acceptance and completion of the pre-order application.
+          This callback response finalizes the order confirmation initiated by
+          the BAP.
+  - api: on_update
+    action_id: on_update_unsolicited
+    owner: BPP
+    responseFor: null
+    unsolicited: true
+    description: The BPP notifies the BAP of the health insurance claim processing
+      status with the order confirmation and references to the claim and renewal
+      form documents.
+    mock:
+      generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogVGhpcyBmdW5jdGlvbiBhbGxvd3MgY3VzdG9taXphdGlvbiBvZiB0aGUgZGVmYXVsdCBwYXlsb2FkIHVzaW5nIHNlc3Npb24gZGF0YQogKiBmcm9tIHByZXZpb3VzIHN0ZXBzIGFuZCB1c2VyIGlucHV0cy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSBkZWZhdWx0UGF5bG9hZCAtIFRoZSBiYXNlIHBheWxvYWQgb2JqZWN0IHdpdGggY29udGV4dCBhbHJlYWR5IHBvcHVsYXRlZC4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhLnVzZXJfaW5wdXRzIC0gVXNlci1wcm92aWRlZCBpbnB1dCB2YWx1ZXMgZm9yIHRoaXMgc3RlcC4KICogQHBhcmFtIHsqfSBzZXNzaW9uRGF0YS5ba2V5XSAtIEFueSBzYXZlZCBkYXRhIGZyb20gcHJldmlvdXMgc3RlcHMgKGRlZmluZWQgaW4gc2F2ZURhdGEgY29uZmlnKS4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZShkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKCgogCiAgaWYoc2Vzc2lvbkRhdGEub3JkZXIpewogZGVmYXVsdFBheWxvYWQubWVzc2FnZS5vcmRlciA9IHNlc3Npb25EYXRhLm9yZGVyWzBdOwp9CgogIC8vIFNldCBjcmVhdGVkX2F0IGFuZCB1cGRhdGVkX2F0IHRvIGN1cnJlbnQgZGF0ZQogICBpZiAoZGVmYXVsdFBheWxvYWQubWVzc2FnZT8ub3JkZXIpIHsKICAgICBpZiAoZGVmYXVsdFBheWxvYWQubWVzc2FnZS5vcmRlci5jcmVhdGVkX2F0KSB7CiAgICAgICAgIGRlbGV0ZSBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlLm9yZGVyLmNyZWF0ZWRfYXQ7CiAgICB9CiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCk7CiAgICAgIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuY3JlYXRlZF9hdCA9IG5vdzsKICAgICAgZGVmYXVsdFBheWxvYWQubWVzc2FnZS5vcmRlci51cGRhdGVkX2F0ID0gbm93OwogIH0KCgoKCgogIC8vIFVwZGF0ZSBkb2N1bWVudCBVUkxzIHRvIHVzZSBkeW5hbWljIGZvcm0gc2VydmljZSBVUkxzCmlmIChkZWZhdWx0UGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8uZG9jdW1lbnRzKSB7CiAgICBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlLm9yZGVyLmRvY3VtZW50cyA9IGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuZG9jdW1lbnRzLm1hcCgoZG9jKSA9PiB7CiAgICAgICAKICAgICAgaWYgKGRvYy5kZXNjcmlwdG9yPy5jb2RlID09PSAnUkVORVdfRE9DJyAmJiBkb2MubWltZV90eXBlID09PSAnYXBwbGljYXRpb24vaHRtbCcgKSB7CiAgICAgICAgY29uc3QgdXJsID0gY3JlYXRlRm9ybVVSTCgiT05EQzpGSVMxMyIsInJlbmV3X2Zvcm0iLHNlc3Npb25EYXRhKSsnJmJhcF91cmk9JyArIGVuY29kZVVSSUNvbXBvbmVudChkZWZhdWx0UGF5bG9hZC5jb250ZXh0LmJhcF91cmkpOwogICAgICAgIGRvYy51cmwgPSB1cmw7CiAgICAgIH0KICAgICAgcmV0dXJuIGRvYzsKICAgIH0pOwogIH0KIAoKIAoKICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7Cn0=
+      validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSB0YXJnZXRQYXlsb2FkIC0gVGhlIGluY29taW5nIHJlcXVlc3QgcGF5bG9hZCB0byB2YWxpZGF0ZS4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogICBjb25zdCBvcmRlciA9IHRhcmdldFBheWxvYWQ/Lm1lc3NhZ2U/Lm9yZGVyOwoKICBpZiAoIW9yZGVyPy5pZCkgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBvcmRlci5pZCIKICAgIH07CiAgfQoKICBpZiAoIW9yZGVyPy5mdWxmaWxsbWVudHM/LlswXT8uc3RhdGU/LmRlc2NyaXB0b3I/LmNvZGUpIHsKICAgIHJldHVybiB7CiAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgY29kZTogNDAwLAogICAgICBkZXNjcmlwdGlvbjogIk1pc3NpbmcgZnVsZmlsbG1lbnQgc3RhdGUiCiAgICB9OwogIH0KCiAgaWYgKAogICAgb3JkZXIuZnVsZmlsbG1lbnRzWzBdLnN0YXRlLmRlc2NyaXB0b3IuY29kZSAhPT0gIkdSQU5URUQiCiAgKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJGdWxmaWxsbWVudCBzdGF0ZSBtdXN0IGJlIEdSQU5URUQiCiAgICB9OwogIH0KCiAgaWYgKCFvcmRlcj8ucGF5bWVudHM/LlswXT8uc3RhdHVzKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJNaXNzaW5nIHBheW1lbnQgc3RhdHVzIgogICAgfTsKICB9CgogIGlmIChvcmRlci5wYXltZW50c1swXS5zdGF0dXMgIT09ICJQQUlEIikgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAiUGF5bWVudCBzdGF0dXMgbXVzdCBiZSBQQUlEIgogICAgfTsKICB9CgogIGlmICghb3JkZXI/LnBheW1lbnRzPy5bMF0/LnBhcmFtcz8udHJhbnNhY3Rpb25faWQpIHsKICAgIHJldHVybiB7CiAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgY29kZTogNDAwLAogICAgICBkZXNjcmlwdGlvbjogIk1pc3NpbmcgcGF5bWVudCB0cmFuc2FjdGlvbl9pZCIKICAgIH07CiAgfQoKICBpZiAoIW9yZGVyPy5jcmVhdGVkX2F0KSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJNaXNzaW5nIG9yZGVyLmNyZWF0ZWRfYXQiCiAgICB9OwogIH0KCiAgaWYgKCFvcmRlcj8udXBkYXRlZF9hdCkgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBvcmRlci51cGRhdGVkX2F0IgogICAgfTsKICB9CiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9Owp9
+      requirements: LyoqCiAqIENoZWNrcyBpZiB0aGUgcmVxdWlyZW1lbnRzIGZvciBwcm9jZWVkaW5nIHdpdGggdGhlIEFQSSBjYWxsIGFyZSBtZXQuCiAqIAogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiAKICogQHJldHVybnMge09iamVjdH0geyB2YWxpZDogYm9vbGVhbiwgY29kZTogbnVtYmVyLCBkZXNjcmlwdGlvbjogc3RyaW5nIH0KICovCmZ1bmN0aW9uIG1lZXRzUmVxdWlyZW1lbnRzKHNlc3Npb25EYXRhKSB7CiAgaWYgKCFzZXNzaW9uRGF0YS5vcmRlcikgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA0MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAib3JkZXIgaXMgcmVxdWlyZWQiCiAgICB9OwogIH0KCiAgaWYgKCFzZXNzaW9uRGF0YS50cmFuc2FjdGlvbklkKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246ICJ0cmFuc2FjdGlvbl9pZCBpcyByZXF1aXJlZCIKICAgIH07CiAgfQoKICBpZiAoIXNlc3Npb25EYXRhLmxhdGVzdE1lc3NhZ2VfaWQpIHsKICAgIHJldHVybiB7CiAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgY29kZTogNDAwLAogICAgICBkZXNjcmlwdGlvbjogIm1lc3NhZ2VfaWQgaXMgcmVxdWlyZWQiCiAgICB9OwogIH0KICByZXR1cm4geyB2YWxpZDogdHJ1ZSwgY29kZTogMjAwLCBkZXNjcmlwdGlvbjogIlJlcXVpcmVtZW50cyBtZXQiIH07Cn0=
+      defaultPayload:
+        context:
+          domain: ONDC:FIS13
+          action: on_update
+          timestamp: 2026-05-13T07:47:45.673Z
+          transaction_id: 878dadad-4264-45c3-8391-4e77af4f341b
+          message_id: b1a8e91a-19a4-4fe8-a254-4a5474299e4b
+          bap_id: bap.example.com
+          bap_uri: https://bap.example.com
+          ttl: PT30S
+          bpp_id: bpp.example.com
+          bpp_uri: https://bpp.example.com
+          version: 2.0.0
+          location:
+            country:
+              code: IND
+            city:
+              code: "*"
+        message:
+          order: {}
+      saveData:
+        transactionId: $.context.transaction_id
+        latestMessage_id: $.context.message_id
+        latestTimestamp: $.context.timestamp
+        bapId: $.context.bap_id
+        bapUri: $.context.bap_uri
+        bppId: $.context.bpp_id
+        bppUri: $.context.bpp_uri
+        city_code: $.context.location.city.code
+        order: $.message.order
+        fulfillment_id: $.message.order.fulfillments[0].id
+        second_fulfillment_id: $.message.order.fulfillments[1].id
+        claim_form: $.message.order.documents[?(@.descriptor.code=='CLAIM_DOC')].url
+        renew_form: $.message.order.documents[?(@.descriptor.code=='RENEW_DOC')].url
+      inputs: {}
+    examples:
+      - name: example for on_update
+        payload:
+          context:
+            domain: ONDC:FIS13
+            action: on_update
+            timestamp: 2026-12-17T11:38:46.742Z
+            transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
+            message_id: 1955b189-fc3f-4840-8253-ee03338d7fe7
+            bap_id: bap.example.com
+            bap_uri: https://bap.example.com
+            ttl: PT30S
+            bpp_id: bpp.example.com
+            bpp_uri: https://bpp.example.com
+            version: 2.0.0
+            location:
+              country:
+                code: IND
+              city:
+                code: "*"
+          message:
+            order:
+              fulfillments:
+                - customer:
+                    contact:
+                      email: joe.adam@abc.org
+                      phone: +91-9999999999
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
+                  type: POLICY
+                  agent:
+                    person:
+                      id: AT12354
+                  state:
+                    descriptor:
+                      code: GRANTED
+              items:
+                - descriptor:
+                    name: Health Gain Plus Individual
+                    short_desc: ABC Individaul Health Insurance Class A with custom addon
+                  id: CHILD_ITEM_ID_I1
+                  parent_item_id: I1
+                  price:
+                    currency: INR
+                    value: "900"
+                  tags:
+                    - descriptor:
+                        name: General Information
+                        code: GENERAL_INFO
+                      list:
+                        - descriptor:
+                            code: COVERAGE_AMOUNT
+                          value: "10000000"
+                        - descriptor:
+                            code: CO_PAYMENT
+                          value: Yes
+                        - descriptor:
+                            code: ROOM_RENT_CAP
+                          value: "25000"
+                        - descriptor:
+                            code: RESTORATION_BENEFIT
+                          value: No
+                        - descriptor:
+                            code: CLAIM_SETTLEMENT_RATIO
+                          value: "0.8"
+                        - descriptor:
+                            code: PRE_HOSPITALIZATION_COVERAGE_DAYS
+                          value: "2"
+                        - descriptor:
+                            code: POST_HOSPITALIZATION_COVERAGE_DAYS
+                          value: "5"
+                        - descriptor:
+                            code: MATERNITY_COVERAGE
+                          value: Yes
+                        - descriptor:
+                            code: INITIAL_WAITING_PERIOD
+                          value: No
+                        - descriptor:
+                            code: CASHLESS_HOSPITALS
+                          value: "50"
+                        - descriptor:
+                            code: ROOM_CATEGORY
+                          value: Deluxe
+                        - descriptor:
+                            code: PROPOSAL_ID
+                          value: ""
+                        - descriptor:
+                            code: UIN
+                          value: 512N314V02
+                  time:
+                    duration: P1Y
+                    label: TENURE
+                  add_ons:
+                    - id: A1
+                      descriptor:
+                        name: Consumables Cover
+                        code: CONSUMABLES_COVER
+                      quantity:
+                        selected:
+                          count: 1
+                      price:
+                        currency: INR
+                        value: "900"
+                      tags:
+                        - descriptor:
+                            name: BAP Inputs
+                            code: BAP_INPUTS
+                          list:
+                            - descriptor:
+                                code: SUM_INSURED
+                              value: "50000"
+                            - descriptor:
+                                code: NOMINEE_DETAILS
+                                short_desc: Describes the format as 'Salutation | First Name | Middle Name |
+                                  Last Name | Relationship | Contact Number'
+                                  represents a full name structure, where the
+                                  values are separated by a pipe (|) symbol
+                              value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
+                    - id: A2
+                      descriptor:
+                        name: Depreciation Cover
+                        code: DEPRECIATION_COVER
+                      quantity:
+                        selected:
+                          count: 2
+                      price:
+                        currency: INR
+                        value: "1000"
+                      tags:
+                        - descriptor:
+                            name: BAP Inputs
+                            code: BAP_INPUTS
+                          list:
+                            - descriptor:
+                                code: SUM_INSURED
+                              value: "50000"
+                            - descriptor:
+                                code: NOMINEE_DETAILS
+                                short_desc: Describes the format as 'Salutation | First Name | Middle Name |
+                                  Last Name | Relationship | Contact Number'
+                                  represents a full name structure, where the
+                                  values are separated by a pipe (|) symbol
+                              value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
+                  fulfillment_ids:
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
+              id: 9dc80b70-61ac-4f83-85e5-cb66bf814553
+              payments:
+                - collected_by: BPP
+                  status: PAID
+                  type: PRE-ORDER
+                  params:
+                    bank_account_number: "1800002341"
+                    bank_code: SBIN0001234
+                    currency: INR
+                    amount: "2900"
+                    transaction_id: ae0271ac-1040-46d7-800f-151857775fae
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
+              provider:
+                descriptor:
+                  long_desc: ABC Insurance Ltd. Deals in multiple Insurance Services like Health,
+                    Motor, Marine etc
+                  name: ABC Insurance Ltd.
+                  short_desc: "ABC Insurance Ltd. India "
+                  images:
+                    - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
+                      size_type: xs
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
+              quote:
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
+                breakup:
+                  - price:
+                      value: "900"
+                      currency: INR
+                    title: BASE_PRICE
+                  - price:
+                      value: "50"
+                      currency: INR
+                    title: CONVIENCE_FEE
+                  - price:
+                      value: "40"
+                      currency: INR
+                    title: TAX
+                  - price:
+                      value: "10"
+                      currency: INR
+                    title: PROCESSING_FEE
+                  - title: ADD_ONS
+                    item:
+                      id: A1
+                    price:
+                      currency: INR
+                      value: "900"
+                  - title: ADD_ONS
+                    item:
+                      id: A2
+                    price:
+                      currency: INR
+                      value: "1000"
+                price:
+                  currency: INR
+                  value: "2900"
+                ttl: P15D
+              status: ACTIVE
+              documents:
+                - descriptor:
+                    code: POLICY_DOC
+                    name: Insurance Policy Document
+                    short_desc: Download your digitally signed policy document here
+                    long_desc: Download you digitally signed policy document here. This document is
+                      password protected. To open this document, please type in
+                      your password in DDMMMYYYYXXXX format where DDMMMYYYY
+                      represents your date of birth, and XXXX represents the
+                      first four letters of your name
+                  mime_type: application/pdf
+                  url: https://abcinsurance.com/policies/O1.pdf
+                - descriptor:
+                    code: CLAIM_DOC
+                    name: Claim Insurance Policy
+                    short_desc: Buyer can claim their insurance by visiting the below url
+                    long_desc: Buyer can claim their insurance by visiting the below url
+                  mime_type: application/html
+                  url: https://abcinsurance.com/claim-policy/
+                - descriptor:
+                    code: RENEW_DOC
+                    name: Renew Insurance Policy
+                    short_desc: Buyer can renew their insurance by visiting the below url
+                    long_desc: Buyer can easily renew their insurance policies by visiting the
+                      following URL
+                  mime_type: application/html
+                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
+              updated_at: 2026-12-17T11:38:46.744Z
+              cancellation_terms:
+                - external_ref:
+                    mimetype: text/html,
+                    url: https://fis.test.bpp.io/cancellation-terms
+              tags:
+                - descriptor:
+                    code: BAP_TERMS
+                    name: BAP Terms of Engagement
+                  display: false
+                  list:
+                    - descriptor:
+                        code: STATIC_TERMS
+                      value: https://api.example-bap.com/booking/terms
+                    - descriptor:
+                        code: OFFLINE_CONTRACT
+                      value: "true"
+                - descriptor:
+                    code: BPP_TERMS
+                    name: BPP Terms of Engagement
+                  display: false
+                  list:
+                    - descriptor:
+                        code: STATIC_TERMS
+                      value: https://api.example-bap.com/booking/terms
+                    - descriptor:
+                        code: OFFLINE_CONTRACT
+                      value: "true"
+              created_at: 2026-12-17T11:38:46.744Z
         type: request
         description: The BPP notifies the BAP of the health insurance claim processing
           status with the order confirmation and references to the claim and
@@ -5308,9 +5308,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_update
-            timestamp: 2026-11-26T10:54:04.820Z
-            transaction_id: d93f5079-c9f8-493f-94e2-f64af6bf56d8
-            message_id: 18a168de-7f98-4aad-a877-1b4e08f9ee36
+            timestamp: 2026-12-17T11:38:48.343Z
+            transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
+            message_id: 6342d2c3-10c7-455d-ba69-ebc122ce43ee
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -5329,7 +5329,7 @@ steps:
                     contact:
                       email: joe.adam@abc.org
                       phone: +91-9999999999
-                  id: b760a2b3-b2a8-45e7-8935-ed1697da4768
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
@@ -5337,7 +5337,7 @@ steps:
                   state:
                     descriptor:
                       code: GRANTED
-                - id: cb7aa209-d84b-4603-bb3e-d30e4a1cbbed
+                - id: c6e79e22-04bb-4fc3-8d51-3b7cd9a64f0b
                   state:
                     descriptor:
                       code: INITIATED
@@ -5454,25 +5454,25 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
                   fulfillment_ids:
-                    - b760a2b3-b2a8-45e7-8935-ed1697da4768
-                    - cb7aa209-d84b-4603-bb3e-d30e4a1cbbed
-              id: 0c5f5499-3ca9-440b-ada7-dfe166e00bdb
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
+                    - c6e79e22-04bb-4fc3-8d51-3b7cd9a64f0b
+              id: 9dc80b70-61ac-4f83-85e5-cb66bf814553
               payments:
                 - collected_by: BPP
                   status: PAID
-                  type: PRE-FULFILLMENT
+                  type: PRE-ORDER
                   params:
                     bank_account_number: "1800002341"
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                    transaction_id: 379a12b9-12de-4b1c-8d4a-90b28c561ed0
-                  id: dde84ff4-bc24-46cc-a638-b1f2c846258c
+                    transaction_id: ae0271ac-1040-46d7-800f-151857775fae
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
                 - collected_by: BPP
                   params:
                     amount: "2900"
                     currency: INR
-                    transaction_id: 78a3b2d7-1da4-4e45-8f9e-758479425ee5
+                    transaction_id: 277f55f8-e44f-44e0-861c-acdf3e7de149
                   status: PAID
                   type: POST_FULFILLMENT
               provider:
@@ -5484,9 +5484,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: f4af776e-8b18-4a5a-97e8-3557fcc27ef5
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: 2eac0fa2-bd2e-4ede-a7ef-9e6e90225ef8
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -5547,8 +5547,8 @@ steps:
                     long_desc: Buyer can easily renew their insurance policies by visiting the
                       following URL
                   mime_type: application/html
-                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=d93f5079-c9f8-493f-94e2-f64af6bf56d8&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
-              updated_at: 2026-11-26T10:54:04.823Z
+                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
+              updated_at: 2026-12-17T11:38:48.345Z
               cancellation_terms:
                 - external_ref:
                     mimetype: text/html,
@@ -5576,7 +5576,7 @@ steps:
                     - descriptor:
                         code: OFFLINE_CONTRACT
                       value: "true"
-              created_at: 2026-11-26T10:54:02.824Z
+              created_at: 2026-12-17T11:38:46.744Z
         type: request
         description: The BPP delivers an unsolicited order update to the BAP containing
           the completed renewal policy details and supporting documents for the
@@ -5635,9 +5635,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_status
-            timestamp: 2026-11-26T10:54:04.866Z
-            transaction_id: d93f5079-c9f8-493f-94e2-f64af6bf56d8
-            message_id: 5fdd5dab-44db-4e39-bd0c-0e358ddc1de6
+            timestamp: 2026-12-17T11:38:48.436Z
+            transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
+            message_id: fecb4f32-e65a-4875-b479-5df8cd04e513
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -5656,7 +5656,7 @@ steps:
                     contact:
                       email: joe.adam@abc.org
                       phone: +91-9999999999
-                  id: b760a2b3-b2a8-45e7-8935-ed1697da4768
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
@@ -5664,7 +5664,7 @@ steps:
                   state:
                     descriptor:
                       code: GRANTED
-                - id: cb7aa209-d84b-4603-bb3e-d30e4a1cbbed
+                - id: c6e79e22-04bb-4fc3-8d51-3b7cd9a64f0b
                   state:
                     descriptor:
                       code: PROCESSING
@@ -5781,28 +5781,28 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
                   fulfillment_ids:
-                    - b760a2b3-b2a8-45e7-8935-ed1697da4768
-                    - cb7aa209-d84b-4603-bb3e-d30e4a1cbbed
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
+                    - c6e79e22-04bb-4fc3-8d51-3b7cd9a64f0b
                   category_ids:
                     - C1
                     - C3
-              id: 0c5f5499-3ca9-440b-ada7-dfe166e00bdb
+              id: 9dc80b70-61ac-4f83-85e5-cb66bf814553
               payments:
                 - collected_by: BPP
                   status: PAID
-                  type: PRE-FULFILLMENT
+                  type: PRE-ORDER
                   params:
                     bank_account_number: "1800002341"
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                    transaction_id: 379a12b9-12de-4b1c-8d4a-90b28c561ed0
-                  id: dde84ff4-bc24-46cc-a638-b1f2c846258c
+                    transaction_id: ae0271ac-1040-46d7-800f-151857775fae
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
                 - collected_by: BPP
                   params:
                     amount: "2900"
                     currency: INR
-                    transaction_id: 78a3b2d7-1da4-4e45-8f9e-758479425ee5
+                    transaction_id: 277f55f8-e44f-44e0-861c-acdf3e7de149
                   status: PAID
                   type: POST_FULFILLMENT
               provider:
@@ -5814,9 +5814,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: f4af776e-8b18-4a5a-97e8-3557fcc27ef5
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: 2eac0fa2-bd2e-4ede-a7ef-9e6e90225ef8
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -5877,8 +5877,8 @@ steps:
                     long_desc: Buyer can easily renew their insurance policies by visiting the
                       following URL
                   mime_type: application/html
-                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=d93f5079-c9f8-493f-94e2-f64af6bf56d8&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
-              updated_at: 2026-11-26T10:54:04.867Z
+                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
+              updated_at: 2026-12-17T11:38:48.437Z
               cancellation_terms:
                 - external_ref:
                     mimetype: text/html,
@@ -5906,7 +5906,7 @@ steps:
                     - descriptor:
                         code: OFFLINE_CONTRACT
                       value: "true"
-              created_at: 2026-11-26T10:54:02.824Z
+              created_at: 2026-12-17T11:38:46.744Z
         type: request
         description: The BPP sends an unsolicited status callback communicating the
           current progress of the health insurance renewal order, including
@@ -5960,9 +5960,9 @@ steps:
           context:
             domain: ONDC:FIS13
             action: on_update
-            timestamp: 2026-11-26T10:54:04.955Z
-            transaction_id: d93f5079-c9f8-493f-94e2-f64af6bf56d8
-            message_id: effd8020-afd9-4dfe-986f-c737a3b041c4
+            timestamp: 2026-12-17T11:38:48.567Z
+            transaction_id: f3f727f5-5f1b-41a5-b9a4-d5b85f497448
+            message_id: 4331085a-c5bf-4218-9aaa-a6fdb4380b96
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -5981,7 +5981,7 @@ steps:
                     contact:
                       email: joe.adam@abc.org
                       phone: +91-9999999999
-                  id: b760a2b3-b2a8-45e7-8935-ed1697da4768
+                  id: 3d47a06e-518f-4581-8565-0553f93dbe3a
                   type: POLICY
                   agent:
                     person:
@@ -5989,7 +5989,7 @@ steps:
                   state:
                     descriptor:
                       code: GRANTED
-                - id: cb7aa209-d84b-4603-bb3e-d30e4a1cbbed
+                - id: c6e79e22-04bb-4fc3-8d51-3b7cd9a64f0b
                   state:
                     descriptor:
                       code: GRANTED
@@ -6106,28 +6106,28 @@ steps:
                                   values are separated by a pipe (|) symbol
                               value: Mr. | Joe | Wick | Adams | Son | +91-9988776655
                   fulfillment_ids:
-                    - b760a2b3-b2a8-45e7-8935-ed1697da4768
-                    - cb7aa209-d84b-4603-bb3e-d30e4a1cbbed
+                    - 3d47a06e-518f-4581-8565-0553f93dbe3a
+                    - c6e79e22-04bb-4fc3-8d51-3b7cd9a64f0b
                   category_ids:
                     - C1
                     - C3
-              id: 0c5f5499-3ca9-440b-ada7-dfe166e00bdb
+              id: 9dc80b70-61ac-4f83-85e5-cb66bf814553
               payments:
                 - collected_by: BPP
                   status: PAID
-                  type: PRE-FULFILLMENT
+                  type: PRE-ORDER
                   params:
                     bank_account_number: "1800002341"
                     bank_code: SBIN0001234
                     currency: INR
                     amount: "2900"
-                    transaction_id: 379a12b9-12de-4b1c-8d4a-90b28c561ed0
-                  id: dde84ff4-bc24-46cc-a638-b1f2c846258c
+                    transaction_id: ae0271ac-1040-46d7-800f-151857775fae
+                  id: 68945520-8c7a-4029-aac5-34a810b23815
                 - collected_by: BPP
                   params:
                     amount: "2900"
                     currency: INR
-                    transaction_id: 78a3b2d7-1da4-4e45-8f9e-758479425ee5
+                    transaction_id: 277f55f8-e44f-44e0-861c-acdf3e7de149
                   status: PAID
                   type: POST_FULFILLMENT
               provider:
@@ -6139,9 +6139,9 @@ steps:
                   images:
                     - url: https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png
                       size_type: xs
-                id: f4af776e-8b18-4a5a-97e8-3557fcc27ef5
+                id: 69b3627b-39b9-4d66-b9bc-46981d3b6fc7
               quote:
-                id: 2eac0fa2-bd2e-4ede-a7ef-9e6e90225ef8
+                id: 12f09935-57ae-4484-9509-0b2a387b13dc
                 breakup:
                   - price:
                       value: "900"
@@ -6202,8 +6202,8 @@ steps:
                     long_desc: Buyer can easily renew their insurance policies by visiting the
                       following URL
                   mime_type: application/html
-                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=d93f5079-c9f8-493f-94e2-f64af6bf56d8&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
-              updated_at: 2026-11-26T10:54:04.956Z
+                  url: undefined/forms/ONDC:FIS13/renew_form/?transaction_id=f3f727f5-5f1b-41a5-b9a4-d5b85f497448&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
+              updated_at: 2026-12-17T11:38:48.569Z
               cancellation_terms:
                 - external_ref:
                     mimetype: text/html,
@@ -6231,7 +6231,7 @@ steps:
                     - descriptor:
                         code: OFFLINE_CONTRACT
                       value: "true"
-              created_at: 2026-11-26T10:54:02.824Z
+              created_at: 2026-12-17T11:38:46.744Z
         type: request
         description: The BPP asynchronously notifies the BAP of status updates and
           progress on the health insurance renewal order, communicating any
